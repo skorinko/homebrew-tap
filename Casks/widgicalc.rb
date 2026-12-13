@@ -1,6 +1,6 @@
 cask "widgicalc" do
-  version "1.1.0,23"
-  sha256 "a2ec7095ada80d409e15cda298e25ed38944e9ac1924b972e84a9aa64e3065b9"
+  version "1.2.0,24"
+  sha256 "08ab986741b3935d8b9ebce33028b0f10d91c84089b06e491a5b418721e213ff"
 
   url "https://downloads.widgicalc.app/WidgiCalc-#{version.csv.first}-#{version.csv.second}.dmg"
   name "WidgiCalc"
